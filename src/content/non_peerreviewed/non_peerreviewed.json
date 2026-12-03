@@ -1,5 +1,122 @@
 [
   {
+    "authors": ["古井 海里", "大上 雅史"],
+    "title": "パレート最適性を考慮した強化学習による抗体CDR配列の多目的最適化",
+    "conference": "第5回日本抗体学会学術大会",
+    "year": "2026",
+    "type": "Oral",
+    "note": "O-13",
+    "showInEnglish": false,
+    "rm": { "type": "presentations", "publication_date": "2026-12-11" }
+  },
+  {
+    "authors": ["古井 海里", "大上 雅史"],
+    "title": "パレート最適性を考慮した強化学習による抗体CDR配列の多目的最適化",
+    "conference": "第5回日本抗体学会学術大会",
+    "year": "2026",
+    "type": "Poster",
+    "note": "P-219A",
+    "showInEnglish": false,
+    "rm": { "type": "presentations", "publication_date": "2026-12-09", "from_event_date": "2026-12-09", "to_event_date": "2026-12-10" }
+  },
+  {
+    "authors": ["今泉 碧斗", "古井 海里", "大上 雅史"],
+    "title": "接触からの距離に基づく学習目標を用いた抗体–抗原コンタクトマップ予測",
+    "conference": "第5回日本抗体学会学術大会",
+    "year": "2026",
+    "type": "Poster",
+    "note": "P-220B",
+    "showInEnglish": false,
+    "rm": { "type": "presentations", "publication_date": "2026-12-09", "from_event_date": "2026-12-09", "to_event_date": "2026-12-10" }
+  },
+  {
+    "authors": ["山内 麻人", "古井 海里", "大上 雅史"],
+    "title": "複数生成モデルの併用とランキング手法が抗体抗原複合体の構造予測精度に与える影響",
+    "conference": "第5回日本抗体学会学術大会",
+    "year": "2026",
+    "type": "Poster",
+    "note": "P-221A",
+    "showInEnglish": false,
+    "rm": { "type": "presentations", "publication_date": "2026-12-09", "from_event_date": "2026-12-09", "to_event_date": "2026-12-10" }
+  },
+  {
+    "authors": ["常井 歩希", "古井 海里", "渡邉 幸夫", "大上 雅史"],
+    "title": "二重特異性抗体における構造情報に基づいた in silico 共通軽鎖設計手法の開発",
+    "conference": "第5回日本抗体学会学術大会",
+    "year": "2026",
+    "type": "Poster",
+    "note": "P-222B",
+    "showInEnglish": false,
+    "rm": { "type": "presentations", "publication_date": "2026-12-09", "from_event_date": "2026-12-09", "to_event_date": "2026-12-10" }
+  },
+  {
+    "authors": ["古井 海里", "大上 雅史"],
+    "title": "少数の実験データで微調整したBoltz-2によるバーチャルスクリーニング性能の向上",
+    "conference": "学術変革領域研究（A）天然物が織り成す化合物潜在空間が拓く生物活性分子デザイン 第3回リトリート",
+    "year": "2026",
+    "type": "Poster",
+    "showInEnglish": false,
+    "rm": { "type": "presentations", "publication_date": "2026-12-07" }
+  },
+  {
+    "authors": ["坂野 晃", "古井 海里", "大上 雅史"],
+    "title": "ProLIT：タンパク質–リガンド複合体立体構造のトークナイズ",
+    "conference": "学術変革領域研究（A）天然物が織り成す化合物潜在空間が拓く生物活性分子デザイン 第3回リトリート",
+    "year": "2026",
+    "type": "Poster",
+    "showInEnglish": false,
+    "rm": { "type": "presentations", "publication_date": "2026-12-07" }
+  },
+  {
+    "authors": ["常井 歩希", "古井 海里", "渡邉 幸夫", "大上 雅史"],
+    "title": "二重特異性抗体における構造情報に基づいた in silico 共通軽鎖設計手法の開発",
+    "conference": "学術変革領域研究（A）天然物が織り成す化合物潜在空間が拓く生物活性分子デザイン 第3回リトリート",
+    "year": "2026",
+    "type": "Poster",
+    "showInEnglish": false,
+    "rm": { "type": "presentations", "publication_date": "2026-12-07" }
+  },
+  {
+    "authors": ["Kairi Furui", "Asato Yamauchi", "Aoto Imaizumi", "Naoto Higaki", "Genki Masuda", "Ayuki Tokoi", "Takuya Fujie", "Yuta Kikuchi", "Masahito Ohue"],
+    "title": "Selection of CASP17 antibody-antigen complex structures based on interface confidence from multiple structure prediction models",
+    "conference": "CASP17",
+    "year": "2026",
+    "type": "Poster",
+    "note": "P27",
+    "url": "https://predictioncenter.org/casp17/doc/CASP17_Poster_book.pdf#page=20",
+    "showInEnglish": true,
+    "rm": { "type": "presentations", "publication_date": "2026-12", "from_event_date": "2026-12-01", "to_event_date": "2026-12-05" }
+  },
+  {
+    "authors": ["Kairi Furui", "Masahito Ohue"],
+    "title": "A Mutation Network Approach for Free Energy Perturbation Calculation of Multi-Point Mutations",
+    "conference": "International Conference on Biophysics and Biomedical Sciences (ICBBS 2026)",
+    "year": "2026",
+    "type": "Poster",
+    "note": "3-220",
+    "showInEnglish": true,
+    "rm": { "type": "presentations", "publication_date": "2026-11-26" }
+  },
+  {
+    "authors": ["Koh Sakano", "Kairi Furui", "Masahito Ohue"],
+    "title": "Discrete Tokenization of Protein–Ligand Complexes for Structure-Based Drug Design",
+    "conference": "International Conference on Biophysics and Biomedical Sciences (ICBBS 2026)",
+    "year": "2026",
+    "type": "Poster",
+    "note": "3-242",
+    "showInEnglish": true,
+    "rm": { "type": "presentations", "publication_date": "2026-11-26" }
+  },
+  {
+    "authors": ["古井 海里", "大上 雅史"],
+    "title": "PATROL：少数の結合親和性評価による抗体CDR配列の多目的最適化",
+    "conference": "第10回 Tokyo Bioinformatics Meeting",
+    "year": "2026",
+    "type": "Poster",
+    "showInEnglish": false,
+    "rm": { "type": "presentations", "publication_date": "2026-10-31" }
+  },
+  {
     "authors": ["Kairi Furui", "Masahito Ohue"],
     "title": "PATROL: Pareto-Aware Reinforcement Learning for Multi-Objective Antibody CDR Optimization with Limited Oracle Calls",
     "conference": "CBI学会2026年大会, Poster session",

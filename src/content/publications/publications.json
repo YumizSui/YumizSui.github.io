@@ -1,6 +1,37 @@
 {
   "internationalJournals": [
     {
+      "authors": ["Kairi Furui", "Masahito Ohue"],
+      "correspondingAuthors": ["Kairi Furui", "Masahito Ohue"],
+      "title": "ProtMutMap: Predicting Protein Binding Free Energy Changes Using Multiple-Mutation Networks",
+      "journal": "J. Chem. Inf. Model.",
+      "details": "2026 (accepted).",
+      "showInEnglish": true,
+      "year": 2026
+    },
+    {
+      "authors": ["Koh Sakano", "Kairi Furui", "Satoshi Yokoshima", "Masahito Ohue"],
+      "correspondingAuthors": ["Masahito Ohue"],
+      "title": "CLaM-NP Score: Evaluating Natural-Product-Likeness with Chemical Language Models",
+      "journal": "Chem. Biol. Drug Des.",
+      "details": "2026 (accepted).",
+      "showInEnglish": true,
+      "year": 2026,
+      "month": 12
+    },
+    {
+      "authors": ["Ayuki Tokoi", "Kairi Furui", "Yukio Watanabe", "Masahito Ohue"],
+      "correspondingAuthors": ["Kairi Furui", "Masahito Ohue"],
+      "title": "Computational evaluation of de novo common light chain CDR-L3 designs for HER2/HER3 bispecific antibodies",
+      "journal": "J. Supercomput.",
+      "details": "82.18, 864, 2026.",
+      "doi": "10.1007/s11227-026-09026-y",
+      "showInEnglish": true,
+      "year": 2026,
+      "month": 12,
+      "rm": { "type": "published_papers", "publication_name": "The Journal of Supercomputing", "publication_date": "2026-12-03", "published_paper_owner_roles": ["corresponding"] }
+    },
+    {
       "authors": ["Kairi Furui", "Shinji Soga", "Rika Yamazaki", "Shigenori Yagi", "Keisuke Uchikawa", "Takatsugu Kosugi", "Takuya Shimomura", "Kana Gondo", "Masahito Ohue"],
       "correspondingAuthors": ["Masahito Ohue"],
       "title": "Integrated AI-Guided de novo CDR-H3 Design and Combinatorial Phage Display for Antibody Discovery",
@@ -28,7 +59,7 @@
       "correspondingAuthors": ["Kairi Furui"],
       "title": "Molecular absorption and fluorescence property prediction via a multimodal consensus model: Winning solution for the transmittance category of the 2nd EUOS/SLAS Joint Challenge",
       "journal": "SLAS Technol.",
-      "details": "100466, 2026.",
+      "details": "42, 100466, 2026.",
       "doi": "10.1016/j.slast.2026.100466",
       "showInEnglish": true,
       "year": 2026,
@@ -291,12 +322,12 @@
   "preprints": [
     {
       "authors": ["Kairi Furui", "Masahito Ohue"],
-      "title": "ProtMutMap: Predicting protein binding free energy changes using multiple-mutation networks",
+      "title": "ProtMutMap: Predicting Protein Binding Free Energy Changes Using Multiple-Mutation Networks",
       "venue": "ChemRxiv preprint",
-      "doi": "10.26434/chemrxiv.15009337/v1",
+      "doi": "10.26434/chemrxiv.15009337/v3",
       "showInEnglish": true,
       "year": 2026,
-      "month": 9
+      "month": 10
     },
     {
       "authors": ["Kairi Furui", "Masahito Ohue"],
